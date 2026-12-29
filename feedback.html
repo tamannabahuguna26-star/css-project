@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Submit Feedback</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">🏠Home</a></li>
+        <li><a href="profile.html">👤Profile</a></li>
+        <li><a href="courses.html">📚Courses</a></li>
+        <li><a href="feedback.html">📝Feedback</a></li>
+        <li><a href="grades.html">🏆Grades</a></li>
+        <li><a href="contact.html">📄Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <div class="feedback">
+      <h2>Feedback Form</h2>
+      <form id="new">
+        <p>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name">
+        </p>
+        <br>
+        <p>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email">
+        </p>
+        <br>
+        <p>
+          <label>Gender:</label>
+          <input type="radio" name="gender"> Male
+          <input type="radio" name="gender"> Female
+        </p>
+        <br>
+        <p>
+          <label for="course">Course:</label>
+          <select id="course">
+            <option>HTML</option>
+            <option>MySQL</option>
+            <option>Programming</option>
+            <option>Mathematics</option>
+            <option>Computer Fundamentals</option>
+          </select>
+        </p>
+        <br>
+        <p>
+          <label for="rating">Rating:</label>
+          <select id="rating">
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Average</option>
+          </select>
+        </p>
+        <br>
+        <label for="message">Feedback:</label><br>
+        <textarea id="message" rows="4" cols="30"></textarea>
+        <p>
+          <br>
+          <input type="checkbox" id="agree">
+          <label for="agree">I agree to submit my feedback.</label>
+        </p>
+        <br>
+        <button id="button">Submit Feedback</button>
+      </form>
+    </div>
+  </main>
+  <footer>
+    <p>&copy 2026 Student Portal</p>
+  </footer>
+</body>
+
+</html>

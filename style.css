@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightpink;
+    font-size: 10px;
+    margin: 0;
+}
+
+header {
+    background-color: palevioletred;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 15px;
+    text-align: center;
+}
+
+footer {
+    background-color: palevioletred;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+h1 {
+    color: pink;
+    font-size: 20px;
+}
+
+h2 {
+    color: brown;
+    font-size: 15px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid white;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: black;
+    font-size: 10px;
+}
+
+.student {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.student h2 {
+    color: brown;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+}
+
+.student p {
+    margin-bottom: 12px;
+    font-size: 10px;
+}
+
+.home-img {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.home-img img {
+    border-radius: 50px;
+    border: 2px solid black;
+    object-fit: cover;
+    width: 120px;
+    height: 120px;
+}
+
+.detail,
+.me,
+.Hobbies,
+.goals {
+    list-style-position: inside;
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.table,
+.table1 {
+    padding-left: 25px;
+}
+
+.table li,
+.table1 li {
+    margin-bottom: 6px;
+}
+
+.grades {
+    text-align: center;
+    margin: 0 35%;
+}
+
+.feedback h2 {
+    text-align: center;
+    color: brown;
+    font-size: 20px;
+}
+
+#new {
+    text-align: center;
+    margin: 0 auto;
+}
+
+#button {
+    background-color: pink;
+    color: black;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+
+#button:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.my {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.my h2 {
+    color: brown;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+
+#courses {
+    margin-top: 15px;
+    margin-bottom: 4px;
+    border-radius: 10px;
+}
+
+.my p {
+    padding-left: 18px;
+}
+
+.ul h2 {
+    color: brown;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+.ul {
+    list-style-position: inside;
+    background: white;
+    padding: 5px;
+    color: black;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+.head {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.head h2 {
+    color: brown;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+.head h2:last-of-type {
+    margin-top: 25px;
+    margin-bottom: 0;
+    border-bottom: none;
+}
+
+#main {
+    margin-top: 15px;
+    margin-bottom: 4px;
+}
+
+.head {
+    padding-left: 18px;
+}
+
+.feedback {
+    background-color: white;
+    width: 500px;
+    border: 2px solid rgb(242, 136, 136);
+    border-radius: 30px;
+}
+
+@media (max-width: 1200px) {
+    nav ul {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    body {
+        background-color: pink;
+    }
+
+    main {
+        padding: 10px;
+        font-size: 8px;
+    }
+}
+
+@media (min-width: 901px) {
+    main {
+        max-width: 90%;
+    }
+
+    body {
+        background-color: aqua;
+    }
+
+    .feedback {
+        width: 80%;
+    }
+
+}
+
+@media (min-width: 901px) {
+    main {
+        max-width: 800px;
+    }
+
+    body {
+        background-color: white;
+    }
+
+}
